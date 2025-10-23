@@ -1,0 +1,14 @@
+streamlit
+python-dotenv
+langchain-google-genai
+langchain_community
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+matplotlib
+reportlab
+pillow
+pandas
+googletrans==4.0.0-rc1
+SpeechRecognition
+pyttsx3
